@@ -740,16 +740,6 @@
         copyBtn.textContent = ok ? "Copied!" : "Copy Email";
         setTimeout(() => { copyBtn.textContent = "Copy Email"; }, 2200);
       });
-
-      document.getElementById("mailto-form").addEventListener("submit", e => {
-        e.preventDefault();
-        const name = document.getElementById("sender-name").value.trim();
-        const subject = document.getElementById("sender-subject").value.trim();
-        const message = document.getElementById("sender-message").value.trim();
-        const body = `Hi Andrew,\n\n${message}\n\nBest,\n${name}`;
-        const href = `mailto:${SITE_DATA.profile.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        window.location.href = href;
-      });
     }
 
     function initModalEvents() {

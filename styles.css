@@ -753,7 +753,8 @@
     ========================================================================= */
     .contact-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr);
+      max-width: 760px;
       gap: 32px;
       align-items: start;
     }
