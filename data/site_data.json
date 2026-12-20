@@ -1,0 +1,551 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "generated_date": "2026-12-19",
+    "source_of_truth": "portfolio-handoff-kit",
+    "confidentiality_note": "Employer-safe public portfolio framing; never claim unheld Product Manager/Owner titles or unverified metrics."
+  },
+  "profile": {
+    "full_name": "Andrew Beliz Bouwens",
+    "display_name": "Andrew Beliz Bouwens",
+    "held_title": "AI Business Analyst",
+    "certification_badge": "Certified SAFe® Scrum Master",
+    "current_company": "Symphonic Distribution",
+    "location": "Grand Rapids, Michigan",
+    "timezone": "EST / EDT",
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Native or Bilingual"
+      },
+      {
+        "language": "Spanish",
+        "proficiency": "Native or Bilingual"
+      }
+    ],
+    "headshot_url": "[MISSING: headshot image file]",
+    "resume_pdf_url": "[MISSING: public-safe resume PDF filename]",
+    "short_bio": "Andrew Beliz Bouwens is an AI Business Analyst at Symphonic Distribution and a Certified SAFe® Scrum Master based in Grand Rapids, Michigan. He took Aria—Symphonic's customer-facing AI assistant handling 11,000+ monthly conversations—to launch in April 2026, and manages its roadmap, backlog, and evaluation program across controlled prompt experiments, LLM-as-judge audits, and human review. Previously, he delivered intelligent automation and document AI pilots at Acrisure, led multi-team agile engagements as a Digital Consultant at Protiviti, and spent seven years scaling brokerage operations at Kraft Lake Insurance Agency (Farmers Insurance).",
+    "about_paragraphs": [
+      "I work at the intersection of business operations, product execution, and applied AI. At Symphonic Distribution, I serve as an AI Business Analyst managing the roadmap, backlog, and quality gates for Aria—a customer-facing AI assistant handling more than 11,000 conversations a month and answering about 59% of support conversations without a ticket. My day-to-day sits where product thinking meets evaluation rigor: analyzing conversation logs by volume and severity, aligning sprint priorities with the VP of Product, writing specifications for engineering, and running controlled prompt experiments and blind human reviews before changes ship.",
+      "Before moving into full-time AI work, I spent eight years in insurance operations and enterprise consulting. At Acrisure, I mapped end-to-end brokerage workflows across acquired agencies, delivered three automations from kickoff through rollout, and served as business analyst on a commercial-policy Document AI pilot—leading a 10-person annotation effort across roughly 250 policies. Earlier, I led three concurrent agile teams as a Digital Consultant at Protiviti and joined Kraft Lake Insurance Agency (the corporate brokerage arm of Farmers Insurance) as an early hire during its growth from 8 to 150 employees.",
+      "That path shaped how I build: I care less about flashy demos and more about whether a system holds up under real traffic, passes field-level quality gates, and earns trust from the people who use it every day. I am currently pursuing an M.S. in Artificial Intelligence at Grand Valley State University (expected December 2029) and am bilingual in English and Spanish."
+    ]
+  },
+  "navigation": [
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Education",
+      "href": "#education"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero_options": [
+    {
+      "id": "strategic",
+      "label": "Strategic & Product-Focused",
+      "headline": "Putting Production AI to Work—Measured, Governed, and Built Around Real Users.",
+      "subheadline": "AI Business Analyst & Certified SAFe® Scrum Master turning complex support, insurance, and operational workflows into tested multi-agent systems, clear backlogs, and lasting adoption."
+    },
+    {
+      "id": "technical",
+      "label": "Technical Builder & Evaluation-Focused",
+      "headline": "Multi-Agent AI, Rigorous Evals, and Practical Automation.",
+      "subheadline": "AI Business Analyst shipping customer-facing LLM systems, Langfuse observability loops, controlled prompt experiments, and human-in-the-loop workflows—from prototype to production."
+    },
+    {
+      "id": "balanced",
+      "label": "Balanced (Default)",
+      "default": true,
+      "headline": "Bridging Business Operations and Production AI.",
+      "subheadline": "I'm Andrew Beliz Bouwens—an AI Business Analyst in Grand Rapids, Michigan. I manage roadmaps, evaluations, and human-in-the-loop rollouts for production AI systems, grounded in eight years of insurance operations and agile delivery."
+    }
+  ],
+  "key_metrics": [
+    {
+      "value": "11,000+",
+      "label": "Monthly AI Conversations (Aria)",
+      "note": "11,596 in Sept 2026"
+    },
+    {
+      "value": "~59%",
+      "label": "Answered Without a Ticket",
+      "note": "58.6% conservative count"
+    },
+    {
+      "value": "86.25%",
+      "label": "Offline Routing Pass Rate",
+      "note": "Up from 70.0% in controlled tests"
+    },
+    {
+      "value": "8 Years",
+      "label": "Insurance Operations & Tech",
+      "note": "Kraft Lake (Farmers) & Acrisure"
+    }
+  ],
+  "experience": [
+    {
+      "id": "symphonic",
+      "role": "AI Business Analyst",
+      "company": "Symphonic Distribution",
+      "company_context": "Music distribution and ancillary services",
+      "location": "Remote",
+      "start_date": "09/2025",
+      "end_date": "Present",
+      "scope_summary": "Manages the product roadmap, 60+ item backlog, evaluation framework, and operational rollout for customer-facing and internal AI systems.",
+      "highlights": [
+        "Took Aria, Symphonic's customer-facing AI chatbot, to launch in April 2026; handles 11,000+ conversations/month (11,596 in Sept 2026) and answers 58.6% of support conversations without a ticket.",
+        "Led the product side of Aria's November 2026 migration to a Laravel orchestrator over four specialist agents (Information, Release, Subscription, Enrollments) with versioned Langfuse prompts and 40 QA scenarios.",
+        "Raised Aria's offline routing pass rate from 70.0% to 86.25% in controlled prompt experiments (80 cases, 3 repeats), ran LLM-as-judge audits across 2,384 conversations, and led a 350-case blind human review.",
+        "Led operational rollout of AskStylo Copilot in Zendesk across ~10 support agents with HITL approval; agents pasted 94.6% of drafts across 9,629 assisted tickets as coverage grew from 25.8% to 37.9% (vendor-reported).",
+        "Calibrated five vision models on 450 artwork-review observations, drove a Python/FastAPI + PaddleOCR prototype across 583 releases, and caught a Spotify Discovery Mode file anomaly affecting 71,858 entries."
+      ]
+    },
+    {
+      "id": "acrisure",
+      "role": "Business Analyst, Intelligent Automation",
+      "company": "Acrisure, LLC",
+      "company_context": "Global insurance brokerage and fintech",
+      "location": "Grand Rapids, MI",
+      "start_date": "05/2024",
+      "end_date": "06/2025",
+      "scope_summary": "Led process discovery, ROI modeling, agile delivery, and brokerage systems integration across automation and Document AI initiatives.",
+      "highlights": [
+        "Managed delivery of three automations from kickoff through rollout and mapped 10 end-to-end business processes across four agencies and MGAs during M&A integration.",
+        "Ran scrum teams (acting Scrum Master) with structured stakeholder alignment and UAT sign-off plans, reducing post-launch enhancement requests by 33%.",
+        "Served as business analyst on a commercial-policy Document AI pilot (100+ page policies and COI requests) and led a 10-person annotation effort across ~250 policy documents (personally annotating/reviewing 50).",
+        "Managed quote-to-bind integrations across brokers, MGAs, and carriers, built Excel ROI models to rank automation priorities, and evaluated AI/ML vendors against SOC 2 compliance."
+      ]
+    },
+    {
+      "id": "protiviti",
+      "role": "Digital Consultant",
+      "company": "Protiviti",
+      "company_context": "Global management and technology consulting",
+      "location": "Grand Rapids, MI",
+      "start_date": "09/2022",
+      "end_date": "03/2024",
+      "scope_summary": "Led multi-team agile delivery for enterprise Adobe Experience Manager web modernization engagements in higher education.",
+      "highlights": [
+        "Led three concurrent agile teams of 4 to 9 people (developers, UX designers, QA, and accessibility specialists) delivering Adobe Experience Manager website projects.",
+        "Co-led monthly and quarterly client reviews, ran bi-weekly sprint demos, and executed functional QA testing against client requirements.",
+        "Mapped content schemas and validated analytics tracking for day-one reporting while managing burndown, resource allocation, and engagement budgets across distributed offshore teams.",
+        "Mentored junior analysts and trained client teams on platform features, authoring user guides for smooth handoff."
+      ]
+    },
+    {
+      "id": "kraft-lake",
+      "role": "Marketing Program Coordinator & Senior Service Advocate",
+      "company": "Kraft Lake Insurance Agency (Farmers Insurance)",
+      "company_context": "Corporate brokerage arm of Farmers Insurance",
+      "location": "Grand Rapids, MI",
+      "start_date": "06/2015",
+      "end_date": "09/2022",
+      "scope_summary": "Early hire supporting brokerage platform operations, 60-carrier portal architecture, agent UX research, and marketing serving ~14,000 Farmers agents.",
+      "highlights": [
+        "Joined as an early hire supporting growth from 8 to 150 employees in three years and earned a dual promotion spanning Marketing and Technology.",
+        "Planned and executed print and digital campaigns for strategic accounts, contributing to 30%+ year-over-year premium growth for 6 consecutive years.",
+        "Directed an internal portal overhaul organizing underwriting guidelines and policy rules across 60 insurance carriers, cutting search time for customer service staff.",
+        "Ran a Farmers agent survey (250 responses in 3 months) to simplify the comparative rating platform interface and drafted screen designs in InDesign/Illustrator that developers built from as specifications."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "aria-multi-agent",
+      "title": "Aria — Multi-Agent Customer Support AI (Launch & V2 Migration)",
+      "category": "Production AI",
+      "association": "Symphonic Distribution",
+      "timeframe": "2025–2026",
+      "hook": "Customer-facing bilingual AI assistant handling 11,000+ monthly conversations across four specialist agents, backed by controlled evals and Langfuse tracing.",
+      "problem": "High-volume recurring support questions across English and Spanish required accurate, policy-safe self-service with truthful ticket escalation.",
+      "architecture": "Launched V1 in April 2026 on a 5-step OpenAI Agent Builder flow; migrated in November 2026 to Aria V2—a Laravel orchestrator over four specialist agents (Information, Release, Subscription, Enrollments) with Langfuse prompt versioning, golden datasets, and a help-center retrieval feedback loop (156 → 254 of 353 articles retrievable in testing).",
+      "role": "AI Business Analyst — took Aria to launch, manage its roadmap and 60+ item backlog (~8 releases), align priorities with VP of Product, write specs, led the product side of V2 migration, and run evals/QA.",
+      "stack": [
+        "OpenAI Platform",
+        "Laravel",
+        "Langfuse",
+        "Promptfoo",
+        "Python",
+        "Pandas",
+        "Snowflake",
+        "Mode",
+        "Zendesk"
+      ],
+      "outcomes": [
+        "11,000+ conversations/month (11,596 in Sept 2026) in English & Spanish",
+        "Answers 58.6% (~59%) of support conversations without a ticket (conservative count)",
+        "70.0% → 86.25% offline routing pass rate in controlled prompt tests (80 cases, 3 repeats)",
+        "2,384 LLM-as-judge conversation audits & 350-case blind human review"
+      ],
+      "url": null,
+      "visual_slot": "[MISSING: sanitized 4-agent orchestrator architecture diagram]"
+    },
+    {
+      "id": "askstylo-copilot",
+      "title": "AskStylo Copilot — Human-in-the-Loop Support Rollout",
+      "category": "AI Enablement & HITL",
+      "association": "Symphonic Distribution",
+      "timeframe": "2026",
+      "hook": "Operational rollout of a KB-grounded Zendesk reply copilot with mandatory human-in-the-loop approval across support operations.",
+      "problem": "Support agents spent heavy time drafting policy-specific Zendesk replies, while fully autonomous replies risked tone or accuracy errors on nuanced tickets.",
+      "architecture": "Configured mandatory HITL review workflows in Zendesk so agents inspect and approve every AI-drafted reply before sending, paired with vendor tone tuning and SOP training.",
+      "role": "Operational Rollout & Vendor Lead — formalized workflows, trained all ~10 support agents, tuned vendor prompts/rules, and reported adoption to leadership.",
+      "stack": [
+        "AskStylo Copilot",
+        "Zendesk",
+        "Knowledge Base",
+        "HITL Workflows",
+        "Change Management"
+      ],
+      "outcomes": [
+        "94.6% of AI drafts pasted across 9,629 assisted tickets (May 29–Aug 27, 2026, vendor-reported)",
+        "Draft coverage rose from 25.8% to 37.9% across ~10 support agents (vendor-reported)"
+      ],
+      "url": null,
+      "visual_slot": "[MISSING: sanitized HITL workflow diagram]"
+    },
+    {
+      "id": "artwork-validation-vision",
+      "title": "Album Artwork Validation Prototype & Vision Model Calibration",
+      "category": "Evaluation & Computer Vision",
+      "association": "Symphonic Distribution",
+      "timeframe": "2026",
+      "hook": "Python/FastAPI OCR + vision-model validation prototype and 5-model benchmark gate across 450+ music releases.",
+      "problem": "Validating album artwork against release metadata before streaming delivery created a manual operational bottleneck.",
+      "architecture": "Python/FastAPI prototype combining PaddleOCR, deterministic title/credit matching, Pydantic-typed vision-model structured outputs, and approve/review/reject routing. Calibrated five frontier and open-weight vision models on macro F1, latency, and cost.",
+      "role": "Prototype Driver & Evaluation Lead — defined schemas, built repeatable CSV evals, ran a 583-release batch ahead of engineering handoff, and enforced quality gates.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "PaddleOCR",
+        "OpenAI Vision",
+        "Gemini",
+        "Qwen",
+        "Kimi",
+        "DeepSeek"
+      ],
+      "outcomes": [
+        "Calibrated 5 vision models on 450 artwork observations (macro F1 0.667–0.734), keeping incumbent when cheaper models failed quality gates",
+        "Evaluated prototype end-to-end on a 583-release batch prior to engineering handoff"
+      ],
+      "url": null,
+      "visual_slot": "[MISSING: sanitized prototype pipeline diagram]"
+    },
+    {
+      "id": "acrisure-doc-ai",
+      "title": "Commercial Policy & COI Document AI Pilot",
+      "category": "InsurTech & Document AI",
+      "association": "Acrisure, LLC",
+      "timeframe": "2024–2025",
+      "hook": "Document AI pilot matching Certificate of Insurance requests against 100+ page commercial policies, backed by a 10-person annotation program.",
+      "problem": "Manually checking COI requests against 100+ page commercial policy packets was slow and error-prone across brokerage and MGA operations.",
+      "architecture": "Collaborated with an external AI vendor and an internal agentic tool team (reaching an early staging build) to extract and match requested coverage against commercial policies, supported by multi-round SME labeling.",
+      "role": "Business Analyst & Annotation Lead — ran project meetings, managed 10 annotators over two months, and personally annotated and reviewed 50 policies.",
+      "stack": [
+        "Document AI",
+        "Applied Epic",
+        "SME Data Annotation",
+        "Excel ROI Modeling",
+        "SOC 2 Review"
+      ],
+      "outcomes": [
+        "~250 commercial policy documents labeled across a 10-person team in 2 months (50 personally annotated/reviewed)",
+        "Part of broader automation program delivering 3 automations, 10 mapped processes, and a 33% drop in enhancement requests"
+      ],
+      "url": null,
+      "visual_slot": "[MISSING: sanitized Document AI workflow diagram]"
+    },
+    {
+      "id": "project-neon-cis635",
+      "title": "Project Neon — Grand Rapids Spatial Risk & Redlining Audit (CIS 635)",
+      "category": "Applied ML & Research",
+      "association": "GVSU M.S. in Artificial Intelligence",
+      "timeframe": "Fall 2026",
+      "hook": "Three-RQ spatial data mining study on 4,803 Grand Rapids commercial/industrial parcels auditing exposure modeling, spatial leakage, and 1937 HOLC redlining fairness.",
+      "problem": "ZIP-code baselines mask parcel-level risk, random CV leaks spatial autocorrelation, and historical redlining footprints can embed structural bias into risk models.",
+      "architecture": "Unified 4,803 Grand Rapids parcels (EPSG:6498) comparing parcel-level exposure vs. ZCTA baselines, Spatial Block CV vs. Random CV + temporal holdout, and a 1937 HOLC redlining audit using Feldman et al. (2015) BER and geometric repair.",
+      "role": "Sole Graduate Researcher & Author — data engineering, spatial modeling, fairness audit, KDD-style report, Colab demo, and presentation.",
+      "stack": [
+        "Python",
+        "Pandas",
+        "Scikit-Learn",
+        "Geospatial Python (EPSG:6498)",
+        "Google Colab",
+        "Jupyter"
+      ],
+      "outcomes": [
+        "Published open reproducible repository, KDD-style report, Colab demo, and deck covering 4,803 commercial/industrial parcels"
+      ],
+      "url": "https://github.com/gimlyly/cis635-grand-rapids-spatial-risk",
+      "visual_slot": "[MISSING: parcel exposure map or slide preview from Project Neon]"
+    },
+    {
+      "id": "local-hybrid-rag",
+      "title": "Local Hybrid RAG Assistant (SQLite + ChromaDB + Ollama)",
+      "category": "Personal Build",
+      "association": "Personal Project",
+      "timeframe": "2026",
+      "hook": "Privacy-first local Python RAG assistant combining deterministic SQLite lookups with ChromaDB vector retrieval and Promptfoo hallucination tests.",
+      "problem": "Vector search alone struggles on exact numeric stats while SQL misses unstructured rules questions.",
+      "architecture": "Query router dispatches exact lookups to SQLite and open-ended questions to ChromaDB (nomic-embed-text embeddings), generating answers locally via Qwen 2.5 32B on Ollama and LangChain, gated by Promptfoo fact-check tests.",
+      "role": "Solo Builder — hybrid routing architecture, local model serving, and Promptfoo eval suite.",
+      "stack": [
+        "Python",
+        "SQLite",
+        "ChromaDB",
+        "nomic-embed-text",
+        "Ollama",
+        "Qwen 2.5 32B",
+        "LangChain",
+        "Promptfoo"
+      ],
+      "outcomes": [
+        "Zero-API-cost local hybrid RAG pipeline with automated Promptfoo regression checks that fail on invented or missing facts"
+      ],
+      "url": "[MISSING: public GitHub repo URL]",
+      "visual_slot": "[MISSING: hybrid RAG routing diagram]"
+    },
+    {
+      "id": "claim-verified-resume-pipeline",
+      "title": "Claim-Verified Resume Tailoring Pipeline",
+      "category": "Personal Build",
+      "association": "Personal Project",
+      "timeframe": "2026",
+      "hook": "Deterministic guardrail pipeline that drafts tailored resumes strictly from a sealed career database and blocks any untraceable claim or number.",
+      "problem": "LLM-assisted resume drafting often fabricates metrics, inflates job titles, or inserts unverified skills.",
+      "architecture": "Ruby and Python tooling anchored to a sealed master.yaml record, paired with automated validators blocking banned words, retired claims, orphan skills, and untraceable metrics, plus fit scoring and interview prep.",
+      "role": "Solo Designer & Builder — schema design, verification rules, scoring engine, and document generation.",
+      "stack": [
+        "Ruby",
+        "Python",
+        "YAML / JSON Schema",
+        "Claude Code",
+        "OpenAI Codex",
+        "PDF/DOCX Generation"
+      ],
+      "outcomes": [
+        "Programmatic claim-traceability gate preventing unverified metrics or titles from entering generated documents"
+      ],
+      "url": "[MISSING: public GitHub repo URL]",
+      "visual_slot": "[MISSING: verification pipeline diagram]"
+    },
+    {
+      "id": "local-llm-telegram-bot",
+      "title": "Self-Hosted LLM Telegram Bot (Infant & Child Food Safety)",
+      "category": "Personal Build",
+      "association": "Personal Project",
+      "timeframe": "2026",
+      "hook": "Self-hosted Ollama LLM chatbot integrated with Telegram for fast, on-device lookup of safe foods for infants and children.",
+      "problem": "Explored local LLM serving, messaging API integration, and conversational UX for practical everyday parenting questions.",
+      "architecture": "Self-hosted Ollama model connected to the Telegram Bot API with custom prompting and local inference.",
+      "role": "Solo Builder — local model deployment, API integration, and prompt engineering.",
+      "stack": [
+        "Ollama",
+        "Self-Hosted LLMs",
+        "Telegram Bot API",
+        "Python"
+      ],
+      "outcomes": [
+        "End-to-end self-hosted conversational bot running locally without cloud inference dependencies"
+      ],
+      "url": "[MISSING: public GitHub repo URL]",
+      "visual_slot": "[MISSING: bot architecture diagram or screenshot]"
+    }
+  ],
+  "skills_groups": [
+    {
+      "domain": "Generative AI, Evaluation & Agentic Systems",
+      "items": [
+        "Multi-Agent Orchestration",
+        "Agentic Workflows",
+        "Retrieval-Augmented Generation (RAG)",
+        "Controlled Prompt & Model Experiments",
+        "LLM-as-Judge Evaluation",
+        "Human Evaluation Programs",
+        "Golden Data Sets & AI Regression Testing",
+        "Langfuse",
+        "LLM Observability",
+        "Promptfoo",
+        "Human-in-the-Loop (HITL) Controls",
+        "Prompt Versioning & Objects",
+        "Spec-Driven Development",
+        "OpenAI Agent Builder",
+        "OpenAI Realtime API",
+        "Claude Code",
+        "OpenAI Codex",
+        "Ollama",
+        "Vision-Language Models",
+        "Document AI",
+        "PaddleOCR",
+        "Data Annotation Programs"
+      ]
+    },
+    {
+      "domain": "Product Strategy, Business Analysis & Enablement",
+      "items": [
+        "Roadmapping",
+        "Product Strategy",
+        "Business Systems Analysis",
+        "Requirements Gathering",
+        "Process & Value Stream Mapping",
+        "RICE Scoring",
+        "AI ROI & Business Cases",
+        "Decision & Risk Logs",
+        "Vendor Management & SOC 2 Evaluation",
+        "Change Management",
+        "AI Enablement & Training",
+        "AI Champion Networks",
+        "SOPs & Executive Presentations",
+        "Quote-to-Bind Brokerage Integrations"
+      ]
+    },
+    {
+      "domain": "Technical Stack, Data & Automation",
+      "items": [
+        "Python",
+        "SQL (MySQL, Snowflake, SQLite)",
+        "FastAPI",
+        "Pydantic",
+        "Pandas",
+        "LangChain",
+        "ChromaDB",
+        "Embeddings",
+        "REST APIs & Webhooks",
+        "JSON Schema Mapping",
+        "Event-Driven Automation",
+        "Zapier",
+        "Make",
+        "Airtable Automations",
+        "Power Platform",
+        "Power BI",
+        "Mode",
+        "Google Colab",
+        "Jupyter Notebooks",
+        "Log Parsing & ETL",
+        "Zendesk",
+        "Applied Epic",
+        "Qualtrics"
+      ]
+    },
+    {
+      "domain": "Agile Delivery & Design Collaboration",
+      "items": [
+        "SAFe 6.0",
+        "Scrum",
+        "Kanban",
+        "Hybrid Agile/Waterfall Delivery",
+        "Sprint Planning & Demos",
+        "UAT & Test Planning",
+        "Jira",
+        "Azure DevOps",
+        "Monday.com",
+        "Miro",
+        "LucidChart",
+        "Figma",
+        "Visio",
+        "Adobe InDesign",
+        "Adobe Illustrator"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science (M.S.) in Artificial Intelligence",
+      "institution": "Grand Valley State University",
+      "status": "In Progress",
+      "expected": "December 2029",
+      "details": "AI Systems track (33 credits). Started Fall 2026. Coursework includes AI 501 (Intro to AI) and CIS 635 (Knowledge Discovery & Data Mining — Project Neon spatial risk study)."
+    },
+    {
+      "degree": "Bachelor of Arts (B.A.) in Sociology & Spanish",
+      "institution": "Grand Valley State University",
+      "status": "Completed",
+      "expected": null,
+      "details": "Dual major in Sociology and Spanish."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified SAFe® Scrum Master",
+      "issuer": "Scaled Agile, Inc.",
+      "dates": "07/2023 – Present"
+    },
+    {
+      "name": "Adobe Experience Manager Certified Professional – Business Practitioner",
+      "issuer": "Adobe",
+      "dates": "04/2023 – 04/2025"
+    },
+    {
+      "name": "Advertising Foundations",
+      "issuer": "LinkedIn Learning",
+      "dates": "06/2019"
+    }
+  ],
+  "speaking_and_enablement": [
+    {
+      "title": "AI Demo Hour (2 Company-Wide Sessions)",
+      "organization": "Symphonic Distribution",
+      "date": "2026",
+      "summary": "Led two internal AI enablement sessions averaging ~50 staff on prompting, context management, and Projects/GPTs; built a reusable library of four guides, three prompts, and a job aid."
+    }
+  ],
+  "volunteering": [
+    {
+      "role": "Volunteer Organizer",
+      "organization": "Grandville Avenue Arts & Humanities",
+      "dates": "06/2021 – 06/2022",
+      "summary": "Enlisted and coordinated 8 Farmers Insurance volunteers to set up, run, and tear down a community event (50% of total event volunteers)."
+    },
+    {
+      "role": "Conference Facilitation",
+      "organization": "Lakeshore Ethnic Diversity Alliance",
+      "dates": "04/2015 – 04/2016",
+      "summary": "Facilitated diversity and stereotyping discussions with high school students at two conferences."
+    },
+    {
+      "role": "Volunteer",
+      "organization": "Immigration Legal Services",
+      "dates": "02/2013 – 03/2015",
+      "summary": "Assisted low-income immigrants with legal affairs, translated government documents from Spanish to English, and digitized records for electronic filing."
+    }
+  ],
+  "contact": {
+    "email": "andrewrbouwens@gmail.com",
+    "linkedin": "https://linkedin.com/in/andrew-bebo",
+    "github_verified_repo": "https://github.com/gimlyly/cis635-grand-rapids-spatial-risk",
+    "github_profile": "[MISSING: confirm whether to link https://github.com/gimlyly publicly]",
+    "calendar_booking": "[MISSING: scheduling URL]",
+    "cta_heading": "Let's Connect",
+    "cta_subcopy": "Based in Grand Rapids, Michigan (EST). Reach out to talk about production AI, LLM evaluation, intelligent automation, or insurance tech."
+  },
+  "seo": {
+    "canonical_url": "[MISSING: custom domain URL]",
+    "title": "Andrew Beliz Bouwens | AI Business Analyst & Intelligent Automation",
+    "meta_description": "Portfolio of Andrew Beliz Bouwens, AI Business Analyst & Certified SAFe® Scrum Master in Grand Rapids, MI. Production multi-agent AI, LLM evals, and automation.",
+    "og_title": "Andrew Beliz Bouwens — Production AI, Evals & Intelligent Automation",
+    "og_description": "AI Business Analyst managing production multi-agent AI (11,000+ monthly chats), controlled LLM evaluations, and intelligent automation across music tech and insurance.",
+    "og_type": "website",
+    "og_image": "[MISSING: 1200x630 social preview image]",
+    "twitter_card": "summary_large_image"
+  }
+}
