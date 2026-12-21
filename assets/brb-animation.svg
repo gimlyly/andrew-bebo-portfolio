@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="brb-title brb-desc">
+  <title id="brb-title">BRB, My Cat&apos;s on Fire</title>
+  <desc id="brb-desc">Animated pixel scene combining the floating UFO saucer and typing alien who pops up an amber BRB sign and heads into the tractor beam.</desc>
+  <style>
+    .px { shape-rendering: crispEdges; }
+    /* Saucer gently hovers up and down */
+    .saucer-bob {
+      animation: saucerFloat 3s ease-in-out infinite;
+    }
+    .beam-pulse {
+      animation: beamPulse 3s ease-in-out infinite;
+    }
+    .light-glow {
+      animation: lightTwinkle 1.6s steps(1, end) infinite;
+    }
+    .mote-1 { animation: moteRise 2.4s linear infinite; }
+    .mote-2 { animation: moteRise 2.4s linear infinite -0.8s; }
+    .mote-3 { animation: moteRise 2.4s linear infinite -1.6s; }
+    /* Terminal blinking cursor */
+    .term-cursor {
+      animation: blink 1s steps(1, end) infinite;
+    }
+    /* 8-second loop: 0-52% typing, 52-59% BRB pause, 59-74% walk left into beam and fade up, 74-93% empty desk with BRB, 93-100% return */
+    .alien-typing-wrap {
+      animation: showTyping 8s steps(1, end) infinite;
+    }
+    .pose-a {
+      animation: poseSwapA 0.35s steps(1, end) infinite;
+    }
+    .pose-b {
+      animation: poseSwapB 0.35s steps(1, end) infinite;
+    }
+    .head-bob {
+      animation: typeBob 0.7s steps(1, end) infinite;
+    }
+    .alien-brb-wrap {
+      animation: walkAway 8s steps(1, end) infinite;
+      opacity: 0;
+    }
+    .brb-sign-wrap {
+      animation: showSign 8s steps(1, end) infinite;
+      opacity: 0;
+    }
+    @keyframes saucerFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-14px); }
+    }
+    @keyframes beamPulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes lightTwinkle {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.55; }
+    }
+    @keyframes moteRise {
+      0% { transform: translateY(0px); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% { transform: translateY(-136px); opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes showTyping {
+      0%, 51.9% { opacity: 1; }
+      52%, 93.9% { opacity: 0; }
+      94%, 100% { opacity: 1; }
+    }
+    @keyframes poseSwapA {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes poseSwapB {
+      0%, 49% { opacity: 0; }
+      50%, 100% { opacity: 1; }
+    }
+    @keyframes typeBob {
+      0%, 49% { transform: translateY(0px); }
+      50%, 100% { transform: translateY(6px); }
+    }
+    /* Alien walks left underneath saucer hull and beams upward cleanly inside the tractor beam */
+    @keyframes walkAway {
+      0%, 51.9% { opacity: 0; transform: translate(0px, 0px); }
+      52%, 58.9% { opacity: 1; transform: translate(0px, 0px); }
+      59%, 61.9% { opacity: 1; transform: translate(-34px, 0px); }
+      62%, 64.9% { opacity: 1; transform: translate(-72px, 0px); }
+      65%, 67.9% { opacity: 1; transform: translate(-112px, 0px); }
+      68%, 70.9% { opacity: 0.9; transform: translate(-154px, -10px); }
+      71%, 73.9% { opacity: 0.52; transform: translate(-192px, -36px); }
+      74%, 76.9% { opacity: 0.22; transform: translate(-216px, -74px); }
+      77%, 100% { opacity: 0; transform: translate(-216px, -74px); }
+    }
+    @keyframes showSign {
+      0%, 51.9% { opacity: 0; transform: translateY(6px); }
+      52%, 93.9% { opacity: 1; transform: translateY(0px); }
+      94%, 100% { opacity: 0; transform: translateY(0px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .saucer-bob, .beam-pulse, .light-glow, .mote-1, .mote-2, .mote-3,
+      .term-cursor, .alien-typing-wrap, .pose-a, .pose-b, .head-bob,
+      .alien-brb-wrap, .brb-sign-wrap {
+        animation: none !important;
+      }
+      .alien-typing-wrap, .pose-a { opacity: 1 !important; }
+      .pose-b, .alien-brb-wrap { opacity: 0 !important; }
+      .brb-sign-wrap { opacity: 1 !important; }
+    }
+  </style>
+
+  <!-- Canvas matching original game background -->
+  <rect width="640" height="360" fill="#FAFBF3"/>
+  <!-- Subtle pixel ground band for unified 16:9 stage -->
+  <rect x="0" y="302" width="640" height="58" fill="#EFF1E5"/>
+  <rect x="0" y="302" width="640" height="2" fill="#DDE1CF"/>
+  <!-- Ground shadow beneath saucer beam -->
+  <ellipse cx="143" cy="308" rx="82" ry="10" fill="#D5DAC8"/>
+
+  <!-- Layer 1: Saucer tractor beam behind alien so alien steps cleanly into the beam -->
+  <g class="beam-pulse px">
+    <polygon points="94,132 192,132 228,305 58,305" fill="#EAF3D3"/>
+    <rect class="mote-1" x="108" y="290" width="8" height="8" fill="#C6F87C"/>
+    <rect class="mote-2" x="140" y="296" width="7" height="7" fill="#C6F87C"/>
+    <rect class="mote-3" x="172" y="286" width="8" height="8" fill="#D7F4BE"/>
+  </g>
+
+  <!-- Layer 2: Alien + desk shadow and full intact alien underneath saucer hull and BRB sign -->
+  <g transform="translate(218, 66) scale(0.74)" class="px">
+    <g><path fill="#686D6B" d="M294 296h34v1h-34zM265 297h63v1h-63zM246 298h82v1h-82zM231 299h97v1h-97zM219 300h109v1h-109zM209 301h119v1h-119zM201 302h127v1h-127zM194 303h134v1h-134zM188 304h156v1h-156zM368 304h112v16h-112zM182 305h162v1h-162zM178 306h166v1h-166zM175 307h169v1h-169zM172 308h172v1h-172zM170 309h174v1h-174zM169 310h175v1h-175zM168 311h176v2h-176zM169 313h175v1h-175zM170 314h174v1h-174zM172 315h172v1h-172zM175 316h169v1h-169zM178 317h166v1h-166zM182 318h162v1h-162zM188 319h156v1h-156zM194 320h150v1h-150zM368 320h110v1h-110zM201 321h143v1h-143zM368 321h103v1h-103zM209 322h135v1h-135zM368 322h95v1h-95zM219 323h125v1h-125zM368 323h85v1h-85zM231 324h113v1h-113zM368 324h73v1h-73zM246 325h98v1h-98zM368 325h58v1h-58zM265 326h79v1h-79zM368 326h39v1h-39zM294 327h50v1h-50zM368 327h10v1h-10z"/></g>
+
+    <!-- Typing alien (aligned with brb coords by +136) -->
+    <g class="alien-typing-wrap">
+      <g transform="translate(136, 0)">
+        <g class="head-bob">
+          <g class="pose-a"><path fill="#142421" d="M64 80h48v16h-48zM168 80h48v16h-48zM64 96h72v32h-72zM152 96h64v32h-64zM96 128h40v24h-40zM152 128h32v24h-32z"/>
+<path fill="#43634A" d="M112 176h56v16h-56z"/>
+<path fill="#799D5A" d="M80 224h64v24h-64zM80 248h96v24h-96zM88 272h32v16h-32zM160 272h32v32h-32zM64 288h56v24h-56zM160 304h48v8h-48z"/>
+<path fill="#C1F577" d="M80 24h120v24h-120zM80 48h152v16h-152zM48 64h184v16h-184zM48 80h16v48h-16zM112 80h56v16h-56zM216 80h16v48h-16zM136 96h16v56h-16zM48 128h48v24h-48zM184 128h48v24h-48zM48 152h152v24h-152zM48 176h64v8h-64zM168 176h32v8h-32zM80 184h32v8h-32zM80 192h88v8h-88zM184 192h32v24h-32zM80 200h96v24h-96zM184 216h88v8h-88zM144 224h128v16h-128zM144 240h104v8h-104z"/></g>
+          <g class="pose-b"><path fill="#142421" d="M64 80h48v16h-48zM168 80h48v16h-48zM64 96h72v32h-72zM152 96h64v32h-64zM96 128h40v24h-40zM152 128h32v24h-32z"/>
+<path fill="#43634A" d="M112 176h56v16h-56z"/>
+<path fill="#799D5A" d="M80 224h64v40h-64zM80 264h96v8h-96zM88 272h32v16h-32zM160 272h32v32h-32zM64 288h56v24h-56zM160 304h48v8h-48z"/>
+<path fill="#C1F577" d="M80 24h120v24h-120zM80 48h152v16h-152zM48 64h184v16h-184zM48 80h16v48h-16zM112 80h56v16h-56zM216 80h16v48h-16zM136 96h16v56h-16zM48 128h48v24h-48zM184 128h48v24h-48zM48 152h152v24h-152zM48 176h64v8h-64zM168 176h48v8h-48zM80 184h32v8h-32zM184 184h32v16h-32zM80 192h88v24h-88zM184 200h64v8h-64zM184 208h88v16h-88zM80 216h96v8h-96zM144 224h32v16h-32zM144 240h104v8h-104zM144 248h80v16h-80z"/></g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Full intact alien walking left into the tractor beam -->
+    <g class="alien-brb-wrap">
+      <g transform="translate(136, 0)">
+        <path fill="#142421" d="M64 80h48v16h-48zM168 80h48v16h-48zM64 96h72v32h-72zM152 96h64v32h-64zM96 128h40v24h-40zM152 128h32v24h-32z"/>
+<path fill="#43634A" d="M112 176h56v16h-56z"/>
+<path fill="#799D5A" d="M80 224h64v24h-64zM80 248h96v24h-96zM88 272h32v16h-32zM160 272h32v32h-32zM64 288h56v24h-56zM160 304h48v8h-48z"/>
+<path fill="#C1F577" d="M80 24h120v24h-120zM80 48h152v16h-152zM48 64h184v16h-184zM48 80h16v48h-16zM112 80h56v16h-56zM216 80h16v48h-16zM136 96h16v56h-16zM48 128h48v24h-48zM184 128h48v24h-48zM48 152h152v24h-152zM48 176h64v8h-64zM168 176h32v8h-32zM80 184h32v8h-32zM80 192h88v8h-88zM184 192h32v24h-32zM80 200h96v24h-96zM184 216h88v8h-88zM144 224h128v16h-128zM144 240h104v8h-104z"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 3: Floating UFO saucer hull (saucer-float.gif) above the alien -->
+  <g transform="translate(14, 18) scale(0.54)">
+    <g class="saucer-bob px">
+      <path fill="#768D84" d="M65 200h50v5h-50zM150 200h70v5h-70zM255 200h70v5h-70zM360 200h55v5h-55zM65 205h350v30h-350z"/>
+<path fill="#ACDB9F" d="M160 45h160v15h-160zM160 60h25v15h-25zM295 60h25v15h-25zM115 75h70v5h-70zM295 75h70v5h-70zM115 80h250v60h-250z"/>
+<path fill="#C4C8B7" d="M90 140h300v30h-300zM30 170h420v10h-420zM30 180h85v20h-85zM150 180h70v20h-70zM255 180h70v20h-70zM360 180h90v20h-90z"/>
+<path fill="#D7F4BE" d="M185 60h110v20h-110z"/>
+      <g class="light-glow">
+        <path fill="#C6F87C" d="M115 180h35v25h-35zM220 180h35v25h-35zM325 180h35v25h-35z"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Layer 4: Desk and monitor in front of alien feet just like original GIF -->
+  <g transform="translate(218, 66) scale(0.74)" class="px">
+    <g><path fill="#17272A" d="M400 112h80v72h-80z"/>
+<path fill="#80919B" d="M384 96h112v16h-112zM384 112h16v72h-16zM480 112h16v72h-16zM384 184h112v24h-112z"/>
+<path fill="#839496" d="M424 208h32v40h-32zM360 248h136v24h-136zM328 280h184v24h-184zM344 304h24v40h-24zM480 304h24v40h-24z"/></g>
+    <g><path fill="#BAF274" d="M416 136h32v16h-32z"/></g>
+    <g class="term-cursor"><path fill="#BAF274" d="M456 152h16v16h-16z"/></g>
+  </g>
+
+  <!-- Layer 5 (top): Amber BRB sign floating cleanly above the intact alien head -->
+  <g class="brb-sign-wrap px">
+    <g transform="translate(262, -1) scale(0.62)">
+      <rect x="164" y="20" width="192" height="96" fill="#17251C"/>
+      <path fill="#17251C" d="M184 40h32v8h-32zM240 40h32v8h-32zM296 40h32v8h-32zM184 48h8v16h-8zM216 48h8v16h-8zM240 48h8v16h-8zM272 48h8v16h-8zM296 48h8v16h-8zM328 48h8v16h-8zM184 64h32v8h-32zM240 64h32v8h-32zM296 64h32v8h-32zM184 72h8v16h-8zM216 72h8v16h-8zM240 72h8v24h-8zM256 72h8v8h-8zM296 72h8v16h-8zM328 72h8v16h-8zM264 80h8v8h-8zM184 88h32v8h-32zM272 88h8v8h-8zM296 88h32v8h-32z"/>
+<path fill="#FFD166" d="M168 24h184v16h-184zM168 40h16v56h-16zM216 40h24v8h-24zM272 40h24v8h-24zM328 40h24v8h-24zM192 48h24v16h-24zM224 48h16v16h-16zM248 48h24v16h-24zM280 48h16v16h-16zM304 48h24v16h-24zM336 48h16v16h-16zM216 64h24v8h-24zM272 64h24v8h-24zM328 64h24v8h-24zM192 72h24v16h-24zM224 72h16v16h-16zM248 72h8v8h-8zM264 72h32v8h-32zM304 72h24v16h-24zM336 72h16v16h-16zM248 80h16v8h-16zM272 80h24v8h-24zM216 88h24v8h-24zM248 88h24v8h-24zM280 88h16v8h-16zM328 88h24v8h-24zM168 96h184v16h-184z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="pg-title pg-desc">
+  <title id="pg-title">Precious Garbage</title>
+  <desc id="pg-desc">Animated pixel scene showing the raccoon and player avatar working side-by-side at their laptops.</desc>
+  <style>
+    .px { shape-rendering: crispEdges; }
+    .r-f0 { animation: stepA 1.2s steps(1, end) infinite; }
+    .r-f1 { animation: stepB 1.2s steps(1, end) infinite; }
+    .a-f0 { animation: stepA 1.2s steps(1, end) infinite -0.6s; }
+    .a-f1 { animation: stepB 1.2s steps(1, end) infinite -0.6s; }
+    @keyframes stepA {
+      0%, 49.9% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes stepB {
+      0%, 49.9% { opacity: 0; }
+      50%, 100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .r-f0, .r-f1, .a-f0, .a-f1 { animation: none !important; }
+      .r-f0, .a-f0 { opacity: 1 !important; }
+      .r-f1, .a-f1 { opacity: 0 !important; }
+    }
+  </style>
+
+  <!-- Canvas matching original game background -->
+  <rect width="640" height="360" fill="#FFFDF5"/>
+  <!-- Subtle floor plane unifying both desks -->
+  <rect x="0" y="303" width="640" height="57" fill="#F3EFE2"/>
+  <rect x="0" y="303" width="640" height="2" fill="#E3DCCA"/>
+  <!-- Crisp pixel contact shadows beneath desks -->
+  <ellipse cx="174" cy="308" rx="108" ry="8" fill="#E3DCCA"/>
+  <ellipse cx="467" cy="308" rx="108" ry="8" fill="#E3DCCA"/>
+
+  <!-- Left: Raccoon (raccoon-working.gif) -->
+  <g transform="translate(44, 42) scale(0.72)" class="px">
+    <g class="r-f0"><path fill="#302D38" d="M85 29h60v25h-60zM213 29h59v25h-59zM85 54h17v68h-17zM128 54h17v17h-17zM213 54h17v17h-17zM255 54h17v68h-17zM128 71h102v26h-102zM60 122h102v9h-102zM196 122h102v9h-102zM60 131h17v59h-17zM94 131h68v8h-68zM196 131h68v8h-68zM281 131h17v59h-17zM94 139h25v17h-25zM145 139h17v17h-17zM196 139h17v17h-17zM238 139h26v17h-26zM94 156h68v17h-68zM196 156h68v17h-68zM94 173h170v9h-170zM162 182h34v8h-34zM60 190h25v17h-25zM280 190h18v17h-18z"/>
+<path fill="#393844" d="M90 190h190v20h-190zM90 210h20v70h-20zM260 210h20v70h-20zM90 280h190v20h-190z"/>
+<path fill="#6B6976" d="M70 300h230v20h-230z"/>
+<path fill="#6D5145" d="M30 300h40v20h-40zM300 300h30v20h-30zM30 320h300v10h-300zM50 330h30v30h-30zM280 330h30v30h-30z"/>
+<path fill="#A6C3B3" d="M110 210h150v20h-150zM110 230h20v10h-20zM180 230h80v10h-80zM110 240h150v10h-150zM110 250h20v10h-20zM220 250h40v10h-40zM110 260h150v20h-150z"/>
+<path fill="#AAA5AD" d="M102 54h26v43h-26zM230 54h25v43h-25zM102 97h153v17h-153zM77 131h17v8h-17zM264 131h17v8h-17zM77 182h42v8h-42zM238 182h43v8h-43z"/>
+<path fill="#E8F27C" d="M119 139h26v17h-26zM213 139h25v17h-25zM130 230h50v10h-50zM130 250h90v10h-90z"/>
+<path fill="#EA7564" d="M85 190h5v17h-5z"/>
+<path fill="#FAF3DF" d="M102 114h153v8h-153zM162 122h34v51h-34zM77 139h17v43h-17zM264 139h17v43h-17zM119 182h43v8h-43zM196 182h42v8h-42z"/></g>
+    <g class="r-f1"><path fill="#302D38" d="M85 39h60v25h-60zM213 39h59v25h-59zM85 64h17v68h-17zM128 64h17v17h-17zM213 64h17v17h-17zM255 64h17v68h-17zM128 81h102v26h-102zM60 132h102v9h-102zM196 132h102v9h-102zM60 141h17v59h-17zM94 141h68v8h-68zM196 141h68v8h-68zM281 141h17v59h-17zM94 149h25v17h-25zM145 149h17v17h-17zM196 149h17v17h-17zM238 149h26v17h-26zM94 166h68v17h-68zM196 166h68v17h-68zM94 183h170v9h-170zM162 192h34v8h-34zM60 200h25v17h-25zM280 200h18v17h-18z"/>
+<path fill="#393844" d="M90 200h190v20h-190zM90 220h20v70h-20zM260 220h20v70h-20zM90 290h190v20h-190z"/>
+<path fill="#6B6976" d="M70 310h230v20h-230z"/>
+<path fill="#6D5145" d="M30 310h40v20h-40zM300 310h30v20h-30zM30 330h300v10h-300zM50 340h30v30h-30zM280 340h30v30h-30z"/>
+<path fill="#A6C3B3" d="M110 220h150v20h-150zM110 240h20v10h-20zM180 240h80v10h-80zM110 250h150v10h-150zM110 260h20v10h-20zM220 260h40v10h-40zM110 270h150v20h-150z"/>
+<path fill="#AAA5AD" d="M102 64h26v43h-26zM230 64h25v43h-25zM102 107h153v17h-153zM77 141h17v8h-17zM264 141h17v8h-17zM77 192h42v8h-42zM238 192h43v8h-43z"/>
+<path fill="#E8F27C" d="M119 149h26v17h-26zM213 149h25v17h-25zM130 240h50v10h-50zM130 260h90v10h-90z"/>
+<path fill="#EA7564" d="M85 200h5v17h-5z"/>
+<path fill="#FAF3DF" d="M102 124h153v8h-153zM162 132h34v51h-34zM77 149h17v43h-17zM264 149h17v43h-17zM119 192h43v8h-43zM196 192h42v8h-42z"/></g>
+  </g>
+
+  <!-- Right: Player Avatar (avatar-working.gif) -->
+  <g transform="translate(337, 42) scale(0.72)" class="px">
+    <g class="a-f0"><path fill="#292830" d="M140 140h20v20h-20zM200 140h20v20h-20z"/>
+<path fill="#392B31" d="M110 30h130v30h-130zM110 60h160v10h-160zM90 70h180v30h-180zM90 100h30v90h-30zM170 100h30v30h-30zM240 100h30v90h-30z"/>
+<path fill="#393844" d="M90 190h190v20h-190zM90 210h20v70h-20zM260 210h20v70h-20zM90 280h190v20h-190z"/>
+<path fill="#6B6976" d="M70 300h230v20h-230z"/>
+<path fill="#6D5145" d="M30 300h40v20h-40zM300 300h30v20h-30zM30 320h300v10h-300zM50 330h30v30h-30zM280 330h30v30h-30z"/>
+<path fill="#A6C3B3" d="M110 210h150v20h-150zM110 230h20v10h-20zM180 230h80v10h-80zM110 240h150v10h-150zM110 250h20v10h-20zM220 250h40v10h-40zM110 260h150v20h-150z"/>
+<path fill="#E8B58F" d="M120 100h50v30h-50zM200 100h40v30h-40zM120 130h120v10h-120zM120 140h20v20h-20zM160 140h40v20h-40zM220 140h20v20h-20zM120 160h120v30h-120z"/>
+<path fill="#E8F27C" d="M130 230h50v10h-50zM130 250h90v10h-90z"/></g>
+    <g class="a-f1"><path fill="#292830" d="M140 150h20v20h-20zM200 150h20v20h-20z"/>
+<path fill="#392B31" d="M110 40h130v30h-130zM110 70h160v10h-160zM90 80h180v30h-180zM90 110h30v90h-30zM170 110h30v30h-30zM240 110h30v90h-30z"/>
+<path fill="#393844" d="M90 200h190v20h-190zM90 220h20v70h-20zM260 220h20v70h-20zM90 290h190v20h-190z"/>
+<path fill="#6B6976" d="M70 310h230v20h-230z"/>
+<path fill="#6D5145" d="M30 310h40v20h-40zM300 310h30v20h-30zM30 330h300v10h-300zM50 340h30v30h-30zM280 340h30v30h-30z"/>
+<path fill="#A6C3B3" d="M110 220h150v20h-150zM110 240h20v10h-20zM180 240h80v10h-80zM110 250h150v10h-150zM110 260h20v10h-20zM220 260h40v10h-40zM110 270h150v20h-150z"/>
+<path fill="#E8B58F" d="M120 110h50v30h-50zM200 110h40v30h-40zM120 140h120v10h-120zM120 150h20v20h-20zM160 150h40v20h-40zM220 150h20v20h-20zM120 170h120v30h-120z"/>
+<path fill="#E8F27C" d="M130 240h50v10h-50zM130 260h90v10h-90z"/></g>
+  </g>
+</svg>

@@ -372,22 +372,22 @@
         {
           title: "BRB, My Cat's on Fire",
           type: "Multiplayer Party Game",
-          status: "ChatGPT Sites Prototype · Netlify Deploy Pending",
-          screenshot_url: null, // Drop assets/brb-screenshot.png and set path here
-          screenshot_hint: "assets/brb-screenshot.png",
-          description: "A chaotic multiplayer party game built on the side. Currently playable via its recorded ChatGPT Sites prototype URL while standalone Netlify deployment is being set up.",
-          url: "https://brb-cat-on-fire.milkynova6.chatgpt.site",
-          cta: "Open ChatGPT Sites Prototype ↗"
+          status: "Live · V1 on Netlify",
+          screenshot_url: "assets/brb-animation.svg",
+          screenshot_hint: "assets/brb-animation.svg",
+          description: "A chaotic alien excuse multiplayer party game built on the side—live and playable in your browser on Netlify.",
+          url: "https://brb-cat-game.netlify.app/",
+          cta: "Play BRB, My Cat's on Fire ↗"
         },
         {
           title: "Precious Garbage",
           type: "Multiplayer Party Game",
-          status: "In Progress · Pre-QA & Pre-Netlify Deploy",
-          screenshot_url: null, // Drop assets/precious-garbage-screenshot.png and set path here
-          screenshot_hint: "assets/precious-garbage-screenshot.png",
-          description: "A second multiplayer party game currently being productionalized. Live mobile/browser QA and standalone Netlify hosting deployment are underway before public release.",
-          url: null,
-          cta: "In Development (Pre-QA)"
+          status: "Live · V1 on Netlify",
+          screenshot_url: "assets/precious-garbage-animation.svg",
+          screenshot_hint: "assets/precious-garbage-animation.svg",
+          description: "A 4–8 player mobile party game where players draw scraps, assign secret mischief, assemble collages, and reveal captioned posters.",
+          url: "https://precious-garbage-game.netlify.app/",
+          cta: "Play Precious Garbage ↗"
         }
       ]
     };
@@ -617,7 +617,7 @@
         <article class="game-card">
           <div style="display: flex; flex-direction: column; gap: 14px;">
             ${g.screenshot_url
-              ? `<div style="aspect-ratio: 16 / 9; border: 2px solid var(--border); overflow: hidden;"><img src="${g.screenshot_url}" alt="${g.title} gameplay screenshot" style="width:100%;height:100%;object-fit:cover;" /></div>`
+              ? `<div style="aspect-ratio: 16 / 9; border: 2px solid var(--border); overflow: hidden;"><img src="${g.screenshot_url}" alt="${g.title} animated preview" style="width:100%;height:100%;object-fit:cover;" /></div>`
               : `<div class="game-screenshot-slot" aria-label="Screenshot placeholder for ${g.title}">
                    <span class="game-slot-label">Screenshot Preview Slot (16:9)</span>
                    <span style="font-size: 0.76rem;">Drop your game screenshot into</span>
