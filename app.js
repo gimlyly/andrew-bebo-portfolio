@@ -75,7 +75,7 @@
             "11,000+ conversations/month (11,596 in Sept 2026) across English and Spanish",
             "Answers 58.6% (about 59%) of support conversations without a ticket (conservative count); incoming ticket volume declining",
             "70.0% → 86.25% offline routing pass rate in controlled prompt experiments (80 cases, 3 repeats; failures cut 72 → 33)",
-            "2,384 conversations audited via LLM-as-judge; 350-case blind human review (224 comparable pairs) used to gate releases"
+            "2,000+ conversations audited via LLM-as-judge; 350-case blind human review (224 comparable pairs) used to gate releases"
           ],
           url: null,
           url_note: "Proprietary production system (no public URL)"
@@ -184,17 +184,17 @@
           url_note: "Public GitHub repo link coming soon"
         },
         {
-          id: "claim-verified-resume-pipeline",
-          title: "Claim-Verified Resume Tailoring Pipeline",
+          id: "claim-verified-document-pipeline",
+          title: "Claim-Verified Document & Guardrail Pipeline",
           category: "Personal Build",
           filter_group: "Personal Builds",
           association: "Personal Project",
           timeframe: "2026",
           hero_metric: "0 invented claims",
           hero_metric_sub: "Sealed YAML source of truth + automated validator",
-          hook: "Deterministic guardrail pipeline that drafts role-specific resumes strictly from a sealed career database and blocks any untraceable claim or metric.",
-          problem: "LLM-generated resumes routinely hallucinate metrics, inflate titles, or sneak in unverified skills that fail technical interviews and erode trust.",
-          architecture: "Built a Ruby and Python workflow anchored to a single sealed master.yaml source of truth, paired with an automated validator that blocks banned words, retired claims, orphan skills, or untraceable numbers—plus automated job-fit scoring and interview study-guide generation.",
+          hook: "Deterministic guardrail pipeline that drafts tailored technical documents strictly from a sealed YAML source of truth and blocks any untraceable claim or metric.",
+          problem: "LLM-generated documents routinely hallucinate metrics, inflate facts, or sneak in unverified claims that break accuracy standards and erode trust.",
+          architecture: "Built a Ruby and Python workflow anchored to a single sealed master.yaml source of truth, paired with an automated validator that blocks banned words, retired claims, orphan tags, or untraceable numbers—plus automated rubric scoring and structured document generation.",
           role: "Solo Designer & Builder — schema design, truthfulness validation rules, scoring algorithm, and document generation pipeline.",
           stack: ["Ruby", "Python", "YAML / JSON Schema", "Claude Code", "OpenAI Codex", "PDF/DOCX Generation"],
           outcomes: [
@@ -231,14 +231,12 @@
           company_context: "Music distribution and ancillary services",
           location: "Remote",
           dates: "09/2025 – Present",
-          scope: "Manages the product roadmap, 60+ item backlog, evaluation framework, and operational rollout for customer-facing and internal AI systems across support and distribution workflows.",
+          scope: "Owns the product roadmap, 60+ item backlog, evaluation framework, and operational rollout for customer-facing and internal AI systems.",
           highlights: [
-            "Took Aria, Symphonic's customer-facing AI chatbot, to launch in April 2026; by September 2026 it handled 11,000+ conversations/month (11,596 in Sept 2026) and answered 58.6% of support conversations without a ticket by a conservative count, alongside declining incoming ticket volume.",
-            "Led the product side of Aria's November 2026 migration from OpenAI Agent Builder to a Laravel orchestrator over four specialist agents (Information, Release, Subscription, Enrollments) with versioned Langfuse prompts and 40 Given/When/Then QA scenarios.",
-            "Raised Aria's offline routing pass rate from 70.0% to 86.25% in controlled prompt experiments (80 cases, 3 repeats; failures cut from 72 to 33), built LLM-as-judge audits over 2,384 conversations, and ran a 350-case blind human review (224 comparable pairs).",
-            "Led the operational rollout of the AskStylo Copilot Zendesk integration across ~10 support agents with mandatory human-in-the-loop review; agents pasted 94.6% of drafts across 9,629 assisted tickets from May to August 2026 as draft coverage rose from 25.8% to 37.9% (vendor-reported).",
-            "Calibrated five vision models on 450 artwork-review observations, drove a Python/FastAPI + PaddleOCR prototype across a 583-release batch, and caught a Spotify Discovery Mode recommendation anomaly affecting 71,858 entries (44.2% vs. 16.8% historical median).",
-            "Led two company-wide 'AI Demo Hour' sessions averaging ~50 staff and built a reusable internal library of guides, prompts, and job aids."
+            "Launched Aria (customer-facing AI chatbot) and led the product side of its V2 migration to a four-agent Laravel orchestrator with Langfuse tracing; handles 11,000+ conversations/month and answers 58.6% without a ticket.",
+            "Raised offline routing pass rate from 70.0% to 86.25% in controlled prompt experiments (80 cases, 3 repeats), backed by LLM-as-judge audits (2,000+ conversations) and a 350-case blind human review.",
+            "Rolled out AskStylo Copilot in Zendesk with mandatory human-in-the-loop review across ~10 support agents (94.6% vendor-reported paste rate across 9,629 assisted tickets).",
+            "Calibrated five vision models across 450 artwork-review observations, flagged a high-volume Spotify Discovery Mode anomaly well above historical median, and led two company-wide 'AI Demo Hour' sessions (~50 staff avg)."
           ]
         },
         {
@@ -247,12 +245,12 @@
           company_context: "Global insurance brokerage and fintech",
           location: "Grand Rapids, MI",
           dates: "05/2024 – 06/2025",
-          scope: "Led process discovery, ROI modeling, agile delivery, and insurance systems integration across automation and Document AI initiatives in an M&A brokerage environment.",
+          scope: "Led process discovery, ROI modeling, agile delivery, and systems integration across automation and Document AI initiatives in an M&A brokerage environment.",
           highlights: [
-            "Managed delivery of three automations from kickoff through production rollout and mapped 10 end-to-end business processes with SMEs across four agencies and MGAs, separating high-ROI candidates from workflows needing cleanup first.",
-            "Ran scrum teams (stepping in as acting Scrum Master) with structured stakeholder alignment calls and UAT sign-off plans, cutting post-launch enhancement requests by 33%.",
-            "Served as business analyst on a commercial-policy Document AI pilot matching COI requests against 100+ page policies, leading a 10-person annotation effort over two months across ~250 policy documents (personally annotating and reviewing 50).",
-            "Managed quote-to-bind platform integrations across brokers, MGAs, and carriers, built Excel ROI models to rank build order, and evaluated AI/ML vendors against SOC 2 compliance."
+            "Shipped three automations end-to-end and mapped 10 brokerage processes across four agencies and MGAs, prioritizing high-ROI candidates.",
+            "Stepped in as acting Scrum Master with structured stakeholder alignment and UAT plans, cutting post-launch enhancement requests by 33%.",
+            "Served as BA on a commercial-policy Document AI pilot (COI requests vs. 100+ page policies), leading a 10-person annotation effort across ~250 documents.",
+            "Managed quote-to-bind integrations, built Excel ROI models, and evaluated AI/ML vendors for SOC 2 compliance."
           ]
         },
         {
@@ -261,12 +259,11 @@
           company_context: "Global management and technology consulting",
           location: "Grand Rapids, MI",
           dates: "09/2022 – 03/2024",
-          scope: "Delivered enterprise Adobe Experience Manager web modernization engagements for higher education clients across concurrent cross-functional agile teams.",
+          scope: "Delivered enterprise Adobe Experience Manager web modernization engagements for higher education clients across concurrent agile teams.",
           highlights: [
-            "Led three concurrent agile teams of 4 to 9 people (developers, UX designers, QA, and accessibility specialists) shipping Adobe Experience Manager website projects.",
-            "Co-led monthly and quarterly client reviews, ran bi-weekly sprint demos of working features, and executed functional QA testing against acceptance criteria.",
-            "Mapped content schemas and validated analytics tracking for day-one reporting while tracking burndown charts, resource allocation, and engagement budgets across distributed offshore teams.",
-            "Mentored junior analysts and trained client teams on new platform capabilities, authoring handoff user guides for sustained adoption."
+            "Led three concurrent agile teams (4–9 people across dev, UX, QA, and accessibility) delivering Adobe Experience Manager website projects.",
+            "Ran bi-weekly sprint demos, co-led monthly/quarterly client reviews, executed functional QA, and tracked budgets and burndowns across distributed offshore teams.",
+            "Mapped content schemas, validated analytics tracking, mentored junior analysts, and authored client handoff guides."
           ]
         },
         {
@@ -275,12 +272,12 @@
           company_context: "Corporate brokerage arm of Farmers Insurance",
           location: "Grand Rapids, MI",
           dates: "06/2015 – 09/2022",
-          scope: "Early foundational hire supporting brokerage platform operations, carrier portal architecture, agent UX research, and multi-channel marketing serving ~14,000 Farmers agents.",
+          scope: "Early foundational hire supporting brokerage platform operations, carrier portals, agent UX research, and marketing serving ~14,000 Farmers agents.",
           highlights: [
-            "Joined as an early hire supporting growth from 8 to 150 employees within three years, earning a dual promotion spanning Marketing and Technology after starting in personal lines customer service.",
-            "Planned and executed print and digital campaigns for strategic accounts, contributing to 30%+ year-over-year premium growth for 6 consecutive years.",
-            "Directed an internal web portal overhaul organizing underwriting guidelines and policy administration rules across 60 insurance carriers, reducing search time for customer service staff.",
-            "Designed and ran a Farmers agent survey (250 responses in 3 months) to simplify the comparative rating platform interface, and drafted screen designs in Adobe InDesign and Illustrator that developers built from as specifications."
+            "Joined early during growth from 8 to 150 employees in three years, earning a dual promotion spanning Marketing and Technology.",
+            "Executed print and digital campaigns contributing to 30%+ year-over-year premium growth for 6 consecutive years.",
+            "Overhauled an internal web portal organizing underwriting guidelines across 60 carriers, cutting lookup time for service staff.",
+            "Ran a 250-response agent survey to simplify the comparative rating platform and drafted UI designs developers built from as specifications."
           ]
         }
       ],
@@ -341,8 +338,7 @@
       ],
       certifications: [
         { name: "Certified SAFe® Scrum Master", issuer: "Scaled Agile, Inc.", dates: "07/2023 – Present" },
-        { name: "Adobe Experience Manager Certified Professional – Business Practitioner", issuer: "Adobe", dates: "04/2023 – 04/2025" },
-        { name: "Advertising Foundations", issuer: "LinkedIn Learning", dates: "06/2019" }
+        { name: "Adobe Experience Manager Certified Professional – Business Practitioner", issuer: "Adobe", dates: "04/2023 – 04/2025" }
       ],
       enablement: [
         {

@@ -251,10 +251,15 @@
       padding: 0;
     }
     .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 34px;
+      line-height: 1;
       text-decoration: none;
       font-size: 0.8rem;
       font-weight: 500;
-      padding: 7px 11px;
+      padding: 0 11px;
       border-radius: var(--radius-pill);
       color: var(--ink-muted);
       white-space: nowrap;
@@ -272,9 +277,7 @@
       font-weight: 600;
     }
     #resume-nav-link {
-      display: inline-block;
       min-width: 104px;
-      text-align: center;
     }
 
     .nav-actions {
@@ -555,12 +558,12 @@
       background: var(--surface-alt);
       border: 1.5px solid var(--border);
       display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
     }
     .project-hero-metric {
+      display: block;
       font-family: var(--font-display);
       font-size: 1.55rem;
       font-weight: 700;
@@ -751,10 +754,19 @@
     /* =========================================================================
        CONTACT & FOOTER
     ========================================================================= */
+    .contact-section .section-header {
+      justify-content: center;
+      text-align: center;
+    }
+    .contact-section .section-lead {
+      margin-left: auto;
+      margin-right: auto;
+    }
     .contact-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      max-width: 760px;
+      max-width: 680px;
+      margin: 0 auto;
       gap: 32px;
       align-items: start;
     }
@@ -764,10 +776,12 @@
       border-radius: var(--radius-card);
       box-shadow: var(--shadow-card);
       padding: 28px;
+      text-align: center;
     }
     .contact-actions {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 10px;
       margin-top: 20px;
     }
@@ -848,13 +862,16 @@
       border-bottom: 2px solid var(--border);
     }
     .modal-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       width: 36px;
       height: 36px;
+      padding: 0;
       border-radius: var(--radius-pill);
       border: var(--border-w) solid var(--border-strong);
       background: var(--bg);
       color: var(--ink);
-      font-size: 1.15rem;
       cursor: pointer;
       flex-shrink: 0;
     }

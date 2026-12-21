@@ -114,9 +114,9 @@
       "highlights": [
         "Took Aria, Symphonic's customer-facing AI chatbot, to launch in April 2026; handles 11,000+ conversations/month (11,596 in Sept 2026) and answers 58.6% of support conversations without a ticket.",
         "Led the product side of Aria's November 2026 migration to a Laravel orchestrator over four specialist agents (Information, Release, Subscription, Enrollments) with versioned Langfuse prompts and 40 QA scenarios.",
-        "Raised Aria's offline routing pass rate from 70.0% to 86.25% in controlled prompt experiments (80 cases, 3 repeats), ran LLM-as-judge audits across 2,384 conversations, and led a 350-case blind human review.",
+        "Raised Aria's offline routing pass rate from 70.0% to 86.25% in controlled prompt experiments (80 cases, 3 repeats), ran LLM-as-judge audits across 2,000+ conversations, and led a 350-case blind human review.",
         "Led operational rollout of AskStylo Copilot in Zendesk across ~10 support agents with HITL approval; agents pasted 94.6% of drafts across 9,629 assisted tickets as coverage grew from 25.8% to 37.9% (vendor-reported).",
-        "Calibrated five vision models on 450 artwork-review observations, drove a Python/FastAPI + PaddleOCR prototype across 583 releases, and caught a Spotify Discovery Mode file anomaly affecting 71,858 entries."
+        "Calibrated five vision models on 450 artwork-review observations, drove a Python/FastAPI + PaddleOCR prototype across 583 releases, and caught a high-volume Spotify Discovery Mode file anomaly well above historical median."
       ]
     },
     {
@@ -194,7 +194,7 @@
         "11,000+ conversations/month (11,596 in Sept 2026) in English & Spanish",
         "Answers 58.6% (~59%) of support conversations without a ticket (conservative count)",
         "70.0% → 86.25% offline routing pass rate in controlled prompt tests (80 cases, 3 repeats)",
-        "2,384 LLM-as-judge conversation audits & 350-case blind human review"
+        "2,000+ LLM-as-judge conversation audits & 350-case blind human review"
       ],
       "url": null,
       "visual_slot": "[MISSING: sanitized 4-agent orchestrator architecture diagram]"
@@ -326,14 +326,14 @@
       "visual_slot": "[MISSING: hybrid RAG routing diagram]"
     },
     {
-      "id": "claim-verified-resume-pipeline",
-      "title": "Claim-Verified Resume Tailoring Pipeline",
+      "id": "claim-verified-document-pipeline",
+      "title": "Claim-Verified Document & Guardrail Pipeline",
       "category": "Personal Build",
       "association": "Personal Project",
       "timeframe": "2026",
-      "hook": "Deterministic guardrail pipeline that drafts tailored resumes strictly from a sealed career database and blocks any untraceable claim or number.",
-      "problem": "LLM-assisted resume drafting often fabricates metrics, inflates job titles, or inserts unverified skills.",
-      "architecture": "Ruby and Python tooling anchored to a sealed master.yaml record, paired with automated validators blocking banned words, retired claims, orphan skills, and untraceable metrics, plus fit scoring and interview prep.",
+      "hook": "Deterministic guardrail pipeline that drafts tailored technical documents strictly from a sealed YAML source of truth and blocks any untraceable claim or number.",
+      "problem": "LLM-assisted document drafting often fabricates metrics, inflates facts, or inserts unverified claims.",
+      "architecture": "Ruby and Python tooling anchored to a sealed master.yaml record, paired with automated validators blocking banned words, retired claims, orphan tags, and untraceable metrics, plus rubric scoring and structured document generation.",
       "role": "Solo Designer & Builder — schema design, verification rules, scoring engine, and document generation.",
       "stack": [
         "Ruby",
@@ -344,7 +344,7 @@
         "PDF/DOCX Generation"
       ],
       "outcomes": [
-        "Programmatic claim-traceability gate preventing unverified metrics or titles from entering generated documents"
+        "Programmatic claim-traceability gate preventing unverified metrics or claims from entering generated documents"
       ],
       "url": "[MISSING: public GitHub repo URL]",
       "visual_slot": "[MISSING: verification pipeline diagram]"
@@ -494,11 +494,6 @@
       "name": "Adobe Experience Manager Certified Professional – Business Practitioner",
       "issuer": "Adobe",
       "dates": "04/2023 – 04/2025"
-    },
-    {
-      "name": "Advertising Foundations",
-      "issuer": "LinkedIn Learning",
-      "dates": "06/2019"
     }
   ],
   "speaking_and_enablement": [
